@@ -1,10 +1,9 @@
-## Script Loading
 Script loading happens in 3 major steps:
 - Parsing
 - Composition
 - Execution
 
-### Parsing
+## Parsing
 When a script is loaded, the source has to be converted ('parsed') into a
 form which is structurally understandable by the composer, loader and compiler.  
 
