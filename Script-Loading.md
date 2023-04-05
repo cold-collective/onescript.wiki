@@ -158,13 +158,6 @@ if jvm class is under oneclasses.:
        call the static initializer
        return get compiled and loaded class
 else:
-   check resolved native class name cache
-   if present:
-       make parent loader load native class
-       return native class
-   else:
-       go through all native class resolvers and use
-         the highest priority resolver to get the full jvm native class name
-       make parent loader load native class
-       return native class
+    make parent loader load native class
+    return native class
 ```
