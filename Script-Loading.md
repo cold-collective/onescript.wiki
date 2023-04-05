@@ -53,6 +53,10 @@ package a.b.c;
 
 /* Will also be classified as script meta statements */
 import "MyScript.os"; /* Importing scripts imports the script class directly. */
+/* Basically the same as:
+ let script = loadAndRunScript("MyScript.os");
+ importClass(script.getScriptClass());
+*/
 import one.runtime.OneRuntime;
 
 /* Classified as script root code statements
@@ -88,6 +92,7 @@ pub class MyClass {
 
 A pseudo-code Java definition of this script loaded would be:
 ```java
+/* Structure */
 a.b.c
  - Script$MyScript
  - MyClass
